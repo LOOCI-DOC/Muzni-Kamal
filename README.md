@@ -1,6 +1,3 @@
-# Muzni-Kamal
-Profile
-
 # 👋 Hi, I'm Muzni Kamal
 
 🎨 **Web Developer & UI Designer**
